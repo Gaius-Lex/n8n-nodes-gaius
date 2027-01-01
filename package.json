@@ -17,7 +17,8 @@
 	"types": "dist/index.d.ts",
 	"scripts": {
 		"build": "tsc && node scripts/postbuild-copy-assets.cjs",
-		"prepublishOnly": "npm run build"
+		"prepublishOnly": "npm run build",
+		"test": "npm run build && node --test --test-force-exit test/*.test.cjs"
 	},
 	"dependencies": {
 		"n8n-core": "^2.16.1",
